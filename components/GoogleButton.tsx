@@ -25,7 +25,7 @@ const clientId = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID ?? "";
 
 /**
  * 구글이 그려 주는 로그인 버튼. 누르면 구글 창에서 계정을 고르고, ID 토큰(credential)을 onCredential 로 넘긴다.
- * 콘솔의 "승인된 자바스크립트 원본"에 이 사이트 주소(http://localhost:3000 등)가 있어야 한다.
+ * 콘솔의 "승인된 자바스크립트 원본"에 이 사이트 주소(http://localhost:8101, :3000 등)가 있어야 한다.
  */
 export function GoogleButton({
   onCredential,

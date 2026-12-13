@@ -71,7 +71,8 @@ public/       정적 파일
 
 ## 콘솔 설정 (로컬)
 
-- 카카오: REST API 키 > 카카오 로그인 리다이렉트 URI 에 `http://localhost:3000/auth/kakao/callback`
-  (서버 `INTERIOR_KAKAO_WEB_REDIRECT_URIS` 에도 같은 값)
-- 구글: 웹 클라이언트 > 승인된 자바스크립트 원본에 `http://localhost:3000`
+- 카카오: REST API 키 > 카카오 로그인 리다이렉트 URI 에 `http://localhost:8101/auth/kakao/callback` (docker compose)과
+  `http://localhost:3000/auth/kakao/callback` (npm run dev)
+  (서버 `INTERIOR_KAKAO_WEB_REDIRECT_URIS` 에도 같은 값, 쉼표로)
+- 구글: 웹 클라이언트 > 승인된 자바스크립트 원본에 `http://localhost:8101` (docker compose)과 `http://localhost:3000` (npm run dev)
 - 토스페이먼츠: 개발자센터의 테스트 클라이언트 키를 `NEXT_PUBLIC_TOSS_CLIENT_KEY` 에
