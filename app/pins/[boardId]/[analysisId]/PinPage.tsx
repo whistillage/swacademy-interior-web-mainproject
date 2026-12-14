@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { PinMasonry, SavePinButton } from "@/components/PinCards";
 import { cachedPin, useSavedPin, followMember, getPin, memberHref, similarPins, unfollowMember, type Pin, type PinDetail } from "@/lib/pins";
 import { useSession } from "@/lib/session";
-import { PhotoDetail } from "@/app/boards/[id]/BoardView";
+import { PhotoDetail } from "@/app/boards/[id]/PhotoDetail";
 import { TasteCompare } from "@/app/boards/[id]/TasteCompare";
 import { Loading } from "@/components/Loading";
 
