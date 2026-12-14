@@ -5049,7 +5049,8 @@ body {
 .assistant-head-title .logo { gap: 0; }
 .assistant-head-text .small-text { font-size: 12.5px; line-height: 1.4; }
 /* 도우미 답: 요약은 짧게, 상품 카드의 고른 이유는 눈에 띄게 */
-.assistant-product-note { display: block; margin-top: 3px; color: #5f5450; font-size: 12.5px; line-height: 1.45; }
+/* 고른 이유는 둥근 상자로 (상품 이름·가격과 나뉘어 보이게. 추천 모델의 이유는 문장이 길다) */
+.assistant-product-note { display: block; margin: 6px 0 2px; padding: 7px 10px; border: 1px solid #f0ddd6; border-radius: 10px; background: #fcf4f1; color: #5f4844; font-size: 12.5px; line-height: 1.5; }
 .assistant-product-note::before { content: "✓ "; color: var(--red); font-weight: 700; }
 /* roomate 글자: 점은 글자마다 두 개씩 정해진 자리, 그림자는 옅게 */
 .roomate-word { letter-spacing: 0.015em; }
